@@ -10,9 +10,9 @@ module.exports = {
     connection: {
       filename: './src/database/database.sqlite'
     },
-    useNullAsDefault: true,
+    userNullAsDefault: true,
     migrations: {
-      directory: './src/database/migrations'
+      directory:'./src/database/migrations'
     }
   },
 

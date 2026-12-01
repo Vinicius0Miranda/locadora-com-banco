@@ -1,15 +1,14 @@
 const connection = require("../database/connection")
 
 const GeneroModel = {
-    async findAll() {
+    async findAll () {
         const result = await connection.raw("SELECT * FROM generos")
 
-        return result
+        return result 
     },
-    
-    async create(data) {
-        const { nome } = data
 
+    async create(data) {
+        const {nome} = data
         const result = await connection.raw(
             "INSERT INTO generos (nome) VALUES (?)",
             [ nome ]
